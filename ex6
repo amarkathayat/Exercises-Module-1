@@ -1,0 +1,14 @@
+total = 0.0
+
+while True:
+    value = input()
+    if value == "0":
+        break
+    try:
+        num = float(value)
+        total += num
+        print("The total is now", total)
+    except:
+        print("That wasn’t a number.")
+
+print("The grand total is", total)

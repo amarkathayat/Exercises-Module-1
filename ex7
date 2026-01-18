@@ -1,0 +1,13 @@
+def custom_encoder(text):
+    reference_string = 'abcdefghijklmnopqrstuvwxyz'
+    positions = []
+    
+    for c in text:
+        c_lower = c.lower()
+        if c_lower in reference_string:
+            positions.append(reference_string.index(c_lower))
+        else:
+            positions.append(-1)
+    
+    return positions
+
